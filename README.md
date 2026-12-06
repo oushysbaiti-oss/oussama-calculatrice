@@ -2,6 +2,8 @@
 
 Mini-projet réalisé pour l’exercice 4 du TP2 Frontend HTML/JavaScript.
 
+[Ouvrir la calculatrice en ligne](https://oushysbaiti-oss.github.io/oussama-calculatrice/) · [Voir le code source](https://github.com/oushysbaiti-oss/oussama-calculatrice)
+
 ## Lancer
 
 Ouvrir `index.html` dans un navigateur.
