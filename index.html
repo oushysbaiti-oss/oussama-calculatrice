@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f4fb" />
+    <title>Calculatrice — TP2 JavaScript</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#haut"><span class="brand-icon">÷</span><span>Calculatrice <small>TP2 JavaScript</small></span></a>
+      <span class="top-label"><span class="live-dot"></span> Prête à calculer</span>
+    </header>
+
+    <main id="haut">
+      <section class="intro">
+        <p class="eyebrow">EXERCICE 4 · HTML, CSS & JAVASCRIPT</p>
+        <h1>Fais tes calculs<br /><span>en toute simplicité.</span></h1>
+        <p class="intro-copy">Une calculatrice rapide pour tes opérations, et un clavier complet pour les calculs du quotidien.</p>
+      </section>
+
+      <section class="quick-card" aria-labelledby="quick-title">
+        <div class="section-heading"><div class="section-icon">∑</div><div><p class="eyebrow">OPÉRATIONS À DEUX NOMBRES</p><h2 id="quick-title">Calcul rapide</h2></div></div>
+        <form id="quick-form">
+          <label class="number-field"><span>Premier nombre</span><input id="first-number" type="number" step="any" placeholder="Ex. 12" /></label>
+          <div class="operation-buttons" role="group" aria-label="Choisir une opération">
+            <button type="button" class="operation active" data-operation="+" aria-label="Addition">+</button>
+            <button type="button" class="operation" data-operation="-" aria-label="Soustraction">−</button>
+            <button type="button" class="operation" data-operation="*" aria-label="Multiplication">×</button>
+            <button type="button" class="operation" data-operation="/" aria-label="Division">÷</button>
+          </div>
+          <label class="number-field"><span>Deuxième nombre</span><input id="second-number" type="number" step="any" placeholder="Ex. 4" /></label>
+          <button class="calculate-button" type="submit">Calculer <span>→</span></button>
+        </form>
+        <div class="quick-result" aria-live="polite"><span>Résultat</span><strong id="quick-result">—</strong><span class="result-expression" id="quick-expression">Choisis une opération et saisis les deux nombres.</span></div>
+        <p class="error-message" id="quick-error" role="alert"></p>
+      </section>
+
+      <section class="calculator-card" aria-labelledby="calculator-title">
+        <div class="calculator-info">
+          <div class="section-heading"><div class="section-icon purple">⌗</div><div><p class="eyebrow">CLAVIER COMPLET</p><h2 id="calculator-title">Calculatrice</h2></div></div>
+          <p>Utilise les boutons ou ton clavier. La calculatrice gère les opérations de base, les décimales et les pourcentages.</p>
+          <div class="tip"><span>✦</span><span><strong>Astuce</strong><br />Tu peux aussi taper les chiffres et les signes directement au clavier.</span></div>
+        </div>
+        <div class="calculator" aria-label="Calculatrice">
+          <div class="display">
+            <div id="calc-history" class="display-history" aria-live="polite">&nbsp;</div>
+            <output id="calc-display" class="display-value" aria-live="polite">0</output>
+          </div>
+          <div class="keypad">
+            <button class="key utility" data-key="clear">AC</button>
+            <button class="key utility" data-key="sign">+/−</button>
+            <button class="key utility" data-key="percent">%</button>
+            <button class="key operator" data-key="/">÷</button>
+            <button class="key" data-key="7">7</button><button class="key" data-key="8">8</button><button class="key" data-key="9">9</button><button class="key operator" data-key="*">×</button>
+            <button class="key" data-key="4">4</button><button class="key" data-key="5">5</button><button class="key" data-key="6">6</button><button class="key operator" data-key="-">−</button>
+            <button class="key" data-key="1">1</button><button class="key" data-key="2">2</button><button class="key" data-key="3">3</button><button class="key operator" data-key="+">+</button>
+            <button class="key utility" data-key="delete" aria-label="Effacer le dernier chiffre">⌫</button><button class="key zero" data-key="0">0</button><button class="key" data-key="decimal">.</button><button class="key equals" data-key="equals">=</button>
+          </div>
+          <p id="calc-error" class="calc-error" role="alert"></p>
+        </div>
+      </section>
+      <footer>Calculatrice d’entraînement · TP2 Frontend HTML/JavaScript</footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
